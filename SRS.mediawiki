@@ -1,6 +1,7 @@
- # **Software Requirements Specification (SRS)**
-                            ## **Web-Based E-commerce** 
-                                  **Version<4.0>**
+ **Software Requirements Specification (SRS)**
+
+ **Web-Based E-commerce** 
+   **Version<4.0>**
 
 
 **Author:**
@@ -340,4 +341,4 @@ Appendix C: To Be Determined List
 Tracking
 Piracy issue
 Vendor engagement
-Fake product determine.
+Fake product determine.> 
