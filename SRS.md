@@ -146,13 +146,13 @@ Since the product uses Hibernate to maintain the database, any problem caused by
 
 
 # 3 External Interface Requirements:
-3.1 User Interfaces:
+# 3.1 User Interfaces:
 The GUI part of our product follows the guideline defined over the web and support all the protocol which are necessary to develop the website. The website is a pure HTML based website so it has a normal user interface to provide the user all the necessary information about the product they are trying to access.
 
-3.2 # Hardware Interfaces:
+# 3.2  Hardware Interfaces:
 The hardware constraints are only one that Tomcat server has to be installed, an IDE with spring support should also be available, and system should have Java 8 JDK 1.8 installed on the computer. Other than this any modern browser will work to display the deployed website.
 
-3.3 # Software Interfaces:
+# 3.3  Software Interfaces:
 The product contains the following dependencies
 Java JDK 1.8
 Tomcat Server
@@ -161,25 +161,25 @@ Spring-Boot version 2+
 IDE with spring support
 MySQL database
 
-3.4 # Communications Interfaces:
+# 3.4 Communications Interfaces:
 
 The product generates an email for some functions so it requires the client's email address and password.
 
 
-4 # System Features:
+# 4 System Features:
 The popularity of eCommerce websites in Bangladesh is significantly rising. However, only a few of them are unique and able to pull customers attention. By having an eCommerce website, we can easily convert our local physical shop into an online shop. Many people are buying products and services online these days. So, investing in an e-commerce website will boost our sales and revenue efficiently and quickly. Responsiveness and user experience are vital to attracting visitors to the website and gradually converting them to loyal customers. We create an engaging and attractive ecommerce website with user-friendly navigation and easy check-out to provide our target customers with a better experience. We add essential features of an e-commerce site like consumer reviews, promotion and discount code system, newsletter signup form, live chat integration, and much more, depending on our requirements. Our eCommerce websites are responsive and well optimized for desktop, mobile, and tablets.
 
-4.1	# Description and Priority:
+# 4.1 Description and Priority:
 E-commerce is the buying and selling of goods and services, or the transmitting of funds or data, over an electronic network, primarily the internet. The user has the ability to create new account and the admin have the authority to add new products to the catalog of the products available on the website.
 
-4.2	# Stimulus/Response Sequences:
+# 4.2 Stimulus/Response Sequences:
 *The user can create new account by going to new account 
 *Admin can add new products to the site by accessing the admin portal 
 *User can browse the catalog on the website 
 *User can add the products to his shopping cart on the product page
  *User can pay from the products by going to the checkout page
 
-4.3   # Functional Requirements:
+# 4.3 Functional Requirements:
 Major feature of our E-commerce solution is pointed out below to give a clearer view why our E-Commerce is going to be better than any other E-Commerce system ever introduced in our country.
 
 # Login and Registration:
