@@ -19,6 +19,7 @@ Date: 11/15/2021
 
 
 **Table of Contents**
+
 **Table of Contents**	2
 Revision History	2
 **1.	Introduction	3**
@@ -62,7 +63,7 @@ Reason For Changes
 Version
 
 
-**Introduction:**
+**1. Introduction:**
 
 E-commerce is fast gaining ground as an accepted and used business paradigm. More and more business houses are implementing websites providing functionality for performing commercial transactions over the web. It is reasonable to say that the process of shopping on the web is becoming commonplace. From a bigger perspective, every website on the internet is the eCommerce Website. It can be the platform, it can be a marketplace, it can be a portal, it can be apps, and it can be an entertainment website, shopping website, online courses website and online degree college. Electronic commerce is an emerging model of new selling and merchandising tools in which buyers are able to participate in all phases of a purchase decision while stepping through those processes electronically rather than in a physical store or by phone. 
 Purpose:
@@ -112,7 +113,7 @@ References:
 We are going to build a web-based multi-vendor E-commerce that will provide very useful services to the users.
 
 2.1 # Product Perspective:
-This is a standalone project created from scratch using Java and its framework Spring-Boot to demonstrate its ability to develop quick and easy to configure and deploy web sites which are not only functional but also extendable to include many other products and modules.
+This is a standalone project created from scratch using Java and its framework Spring-Boot to demonstrate its ability to develop quick and easy to configure and deploy websites that are not only functional but also extendable to include many other products and modules.
 
 2.2 # Product Functions:
 
@@ -144,9 +145,9 @@ Since the product uses Hibernate to maintain the database, any problem caused by
 
 
 
-# External Interface Requirements:
+# 3 External Interface Requirements:
 3.1 User Interfaces:
-The GUI part of our product follows the guideline defined over the web and support all the protocol which are necessary to develop the website. The website is a pure HTML base website so it has a normal user interface to provide the user all the necessary information about the product they are trying to access.
+The GUI part of our product follows the guideline defined over the web and support all the protocol which are necessary to develop the website. The website is a pure HTML based website so it has a normal user interface to provide the user all the necessary information about the product they are trying to access.
 
 3.2 # Hardware Interfaces:
 The hardware constraints are only one that Tomcat server has to be installed, an IDE with spring support should also be available, and system should have Java 8 JDK 1.8 installed on the computer. Other than this any modern browser will work to display the deployed website.
