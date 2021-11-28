@@ -23,7 +23,7 @@
 |5.0|17.11.2021|Md. Riyad-Ur-Rahman| |
 
 * Chapter 1
-* 1. Introduction:
+**  1. Introduction:
 
 E-commerce is fast gaining ground as an accepted and used business paradigm. More and more business houses are implementing websites providing functionality for performing commercial transactions over the web. It is reasonable to say that the process of shopping on the web is becoming commonplace. From a bigger perspective, every website on the internet is the eCommerce Website. It can be the platform, it can be a marketplace, it can be a portal, it can be apps, and it can be an entertainment website, shopping website, online courses website and online degree college. Electronic commerce is an emerging model of new selling and merchandising tools in which buyers are able to participate in all phases of a purchase decision while stepping through those processes electronically rather than in a physical store or by phone. 
 ***  1.1 Purpose:
@@ -75,7 +75,7 @@ The aim of this project is to promote an efficient, user-friendly, time-efficien
  6. https://chaldal.com/
 
 * Chapter 2
-*** Overall Description:
+*** 2. Overall Description:
 We are going to build a web-based multi-vendor E-commerce that will provide very useful services to the users.
 
 *** 2.1 Product Perspective:
@@ -106,201 +106,137 @@ A User Guide will be given with the product which will contain details about all
 Since the product uses Hibernate to maintain the database, any problem caused by the Hibernate cannot be resolved if it is very complex since we don’t know what it is trying to do behind the function call.
 
 
+* Chapter 3
 
+**  3. External Interface Requirements:
+***  3.1 User Interfaces:
+The GUI part of our product follows the guideline defined over the web and support all the protocol which are necessary to develop the website. The website is a pure HTML based website so it has a normal user interface to provide the user with all the necessary information about the product they are trying to access.
 
-# 3 External Interface Requirements:
-# 3.1 User Interfaces:
-The GUI part of our product follows the guideline defined over the web and support all the protocol which are necessary to develop the website. The website is a pure HTML based website so it has a normal user interface to provide the user all the necessary information about the product they are trying to access.
+***  3.2  Hardware Interfaces:
+The hardware constraints are only one that Tomcat server has to be installed, an IDE with spring support should also be available, and the system should have Java 8 JDK 1.8 installed on the computer. Other than this any modern browser will work to display the deployed website.
 
-# 3.2  Hardware Interfaces:
-The hardware constraints are only one that Tomcat server has to be installed, an IDE with spring support should also be available, and system should have Java 8 JDK 1.8 installed on the computer. Other than this any modern browser will work to display the deployed website.
+***  3.3  Software Interfaces:
 
-# 3.3  Software Interfaces:
-The product contains the following dependencies
-Java JDK 1.8
-Tomcat Server
-Spring Version 5+
-Spring-Boot version 2+
-IDE with spring support
-MySQL database
+1. The product contains the following dependencies
+1. Java JDK 1.8
+1. Tomcat Server
+1. Spring Version 5+
+1. Spring-Boot version 2+
+1. IDE with spring support
+1. MySQL database
 
-# 3.4 Communications Interfaces:
-
+*** 3.4 Communications Interfaces:
 The product generates an email for some functions so it requires the client's email address and password.
 
+* Chapter 4
 
-# 4 System Features:
-The popularity of eCommerce websites in Bangladesh is significantly rising. However, only a few of them are unique and able to pull customers attention. By having an eCommerce website, we can easily convert our local physical shop into an online shop. Many people are buying products and services online these days. So, investing in an e-commerce website will boost our sales and revenue efficiently and quickly. Responsiveness and user experience are vital to attracting visitors to the website and gradually converting them to loyal customers. We create an engaging and attractive ecommerce website with user-friendly navigation and easy check-out to provide our target customers with a better experience. We add essential features of an e-commerce site like consumer reviews, promotion and discount code system, newsletter signup form, live chat integration, and much more, depending on our requirements. Our eCommerce websites are responsive and well optimized for desktop, mobile, and tablets.
+** 4. System Features
 
-# 4.1 Description and Priority:
-E-commerce is the buying and selling of goods and services, or the transmitting of funds or data, over an electronic network, primarily the internet. The user has the ability to create new account and the admin have the authority to add new products to the catalog of the products available on the website.
+The popularity of eCommerce websites in Bangladesh is significantly rising. However, only a few of them are unique and able to pull customers’ attention. By having an eCommerce website, we can easily convert our local physical shop into an online shop. Many people are buying products and services online these days. So, investing in an e-commerce website will boost our sales and revenue efficiently and quickly. Responsiveness and user experience are vital to attracting visitors to the website and gradually converting them to loyal customers. We create an engaging and attractive eCommerce website with user-friendly navigation and easy check-out to provide our target customers with a better experience. We add essential features of an e-commerce site like consumer reviews, promotion and discount code system, newsletter signup form, live chat integration, and much more, depending on our requirements. Our eCommerce websites are responsive and well optimized for desktop, mobile, and tablets.
 
-# 4.2 Stimulus/Response Sequences:
-*The user can create new account by going to new account 
-*Admin can add new products to the site by accessing the admin portal 
-*User can browse the catalog on the website 
-*User can add the products to his shopping cart on the product page
- *User can pay from the products by going to the checkout page
+*** 4.1 Description and Priority
 
-# 4.3 Functional Requirements:
-Major feature of our E-commerce solution is pointed out below to give a clearer view why our E-Commerce is going to be better than any other E-Commerce system ever introduced in our country.
+E-commerce is the buying and selling of goods and services, or the transmitting of funds or data, over an electronic network, primarily the internet.
 
-# Login and Registration:
-Both Business and general user will have separate login and registration system. They will have to provide their Email, First Name, Last Name, Phone Number, and Password to signup first and then their data will be collected in our database permanently. So, whenever they login again, they will directly be taken to the main homepage of the website.
+The user can create a new account and the admin have the authority to add new products to the catalog of the products available on the website.
 
-# Homepage: 
-The homepage will consist of navigation bars that will contain links of other pages linked to homepage. User can get a primary overview from the homepage what the website is about and which facilities it is providing.
+*** 4.2	Stimulus/Response Sequences
 
-# Product Uploading: 
-Business Users will have the option to upload products. While uploading products, they can add product name, category, short description, picture, price tags etc. 
+1. The user can create a new account by going to a new account 
+1. Admin can add new products to the site by accessing the admin portal 
+1. Users can browse the catalog on the website 
+1. Users can add the products to their shopping cart on the product page 
+1. User can pay for the products by going to the checkout page
 
-# Searching Products: 
+
+
+*** 4.3   Functional Requirements
+
+A major feature of our E-commerce solution is pointed out below to give a clearer view of why our E-Commerce is going to be better than any other E-Commerce system ever introduced in our country.
+
+
+*** Login and Registration: 
+Both Business and the general user will have separate login and registration systems. They will have to provide their Email, First Name, Last Name, Phone Number, Password to signup first, and then their data will be collected in our database permanently. So, whenever they log in again, they will directly be taken to the main homepage of the website.
+ 
+
+*** Homepage: 
+The homepage will consist of navigation bars that will contain links to other pages linked to the homepage. Users can get a primary overview from the homepage of what the website is about and which facilities it is providing.
+
+*** Product Uploading: 
+Business Users will have the option to upload products. While uploading products, they can add the product name, category, short description, picture, price tags, etc. 
+
+*** Searching Products: 
 General Users will go through these products and select the ones they prefer according to their choice and budget. The products will be categorized and shown from price variation to most popular which will make it easy for them to take decisions. 
 
-# Cart: 
-Products will be added to General users’ cart. Every general user gets a specific ID after signing up in our database. According to that ID and after cross matching with their cart ID’s, they will proceed to checkout. Before checking out they will see their total amount of money they need to pay adding additional delivery charges. 
+*** Cart: 
+Products will be added to the General users’ carts. Every general user gets a specific ID after signing up in our database. According to that ID and after crossmatching with their cart IDs, they will proceed to checkout. Before checking out they will see the total amount of money they need to pay adding additional delivery charges. 
 
-# Checkout and Payment: 
-They can then give their payment method here. How they want to pay and also address for their home delivery. Payment can be done through payment gateway system which will provide services of payment through visa or master card. Manual payment can also be done on our cash on delivery system.
- 
-# Comments: 
-General users will be able to make review of products through comments so that they can share their experience with other customers and encourage them to buy those products.
+*** Checkout and Payment: 
+They can then give their payment method here. How they want to pay and also address for their home delivery. Payment can be done through a payment gateway system that will provide services of payment through visa or master card. Manual payment can also be done on our cash on delivery system. 
 
-# Performance Requirements:
+*** Comments: 
+General users will be able to make a review of products through comments so that they can share their experience with other customers and encourage them to buy those products.
+
+* Chapter 5
+** 5. Other Nonfunctional Requirements:
+
+*** 5.1	Performance Requirements:
 Response time should not be too long and it should be as short as possible. Response to any kind of interaction must take no longer than 3 seconds to appear on the screen. The website should allow a lot of people to use it at a time.
 
-5.2 # Safety Requirements:
+*** 5.2 Safety Requirements:
 This website will not influence information put away the exterior of its server nor will it influence any other web applications. It cannot cause any harm to the phone and computer or its inner components. The as it were potential security concern related to this application applies to essentially all components. These sites ought to not be utilized while working a vehicle or in any other circumstance where the user's consideration must be centered somewhere else.
 
-5.3 # Security Requirements:
-1. System will secure the private information of the customer, owner and deliveryman. 
-2. System will secure maintain payment information. 
-3. Except customer himself and the owner, no one should be allowed to see the customer’s purchase history. 
-4. System will use a secure database. 
-5. Normal users can just read or write information but they cannot edit or modify existing information. Ethical Requirements: 
-6. Customers have to get their deserved products without any change.
-7. Every customer should get their desired product in time.
+*** 5.3 Security Requirements:
+1. The system will secure the private information of the customer, owner and deliveryman. 
+1. The system will secure maintain payment information. 
+1. Except for the customer himself and the owner, no one should be allowed to see the customer’s purchase history. 
+1. The system will use a secure database. 
+1. Normal users can just read or write information but they cannot edit or modify existing information. Ethical Requirements: 
+1. Customers have to get their deserved products without any change.
+1. Every customer should get their desired product in time.
 
-#  Software Quality Attributes:
+*** 5.4 Software Quality Attributes:
 This program is simple to utilize for both designers and clients. A few critical properties of our project are that it is secured, usable, accessible, well performed. A few other traits that we worked on are adaptability, strength, operability, viability. We emphasized more on straightforwardness instead of predominance so that common individuals discover it simple to utilize.
 
-5.5 # Business Rules:
+*** 5.5 Business Rules:
 Our program will be built in such a way that it'll be reliable to all. Security is our fundamental concern so that it doesn't make any mistake and in case of a blunder, it'll have a framework so that our clients can get a discount. We'll moreover, guarantee that our clients and sales representatives both can effortlessly unravel an exchange mistake
 
-**Other Requirements:**
+* Chapter 6
+**  6. Other Requirements:
 Need some budget and investment.
-Appendix A: 
-Glossary:
-Acronym
-Definition
-B2B
-Business-to-Business
-B2C
-Business-to-Consumer
-BPM
-Business Process Management
-C2C
-Consumer-to-Consumer
-D
-Deliverable
-QoS
-Quality of Service
-SoF
-Sign-Off
-SiN
-Sign-In
-Barcode
 
+* Appendix A: 
+*** Glossary:
 
-A unique identifier assigned to single items
+|Acronym  |Definition      |
+|----------|-------------|
+|B2B|Business-to-Business|
+| B2C|  Business-to-Consumer |
+| BPM |    Business Process Management  |
+| C2C | Consumer-to-Consumer |
+| D   |      Deliverable      |
+|QoS|Quality of Service|
+| SoF |  Sign-Off |
+| SiN |    Sign-In   |
+| Barcode | A unique identifier assigned to single items |
+| C2B   |      Consumer to Business     |
+|B2E|Business to Employee|
+| Checkout |  The process a customer goes through to purchase an Item |
+| Customer|    A person that is a user of the system but has created an account   |
+| Item |    An individual entity in the inventory which has several descriptive   |
+| Item | An individual entity in the inventory which has several descriptive attributes |
+| Member|A person that is a customer of the system and has requested to be sent promotions   
+|Manager|A single person that has the ability to create, retrieve, update and delete items in the store. This person cannot simultaneously act as a Customer and Manager.                                                   
+| SRS|  Software Requirements Specification |
+| Promotion |An item-wide percentage-off price discount applied to a Member's shopping cart
+| Session | The time which a User is actively using the system  |
+| Shopping Cart |An object that lists a Customer's selected Items, their applied promotions and gives them an option to check out|
+| User   | The person who operates the software product   |
+|Stock|The quantity of any particular item the inventory has on hand|
+| Transaction| The information related to a customer's purchase that is logged|
 
-
-C2B
-Consumer to Business
-B2E
-Business to Employee
-Checkout
-
-
-The process a Customer goes through to purchase an Item
-
-
-Customer
-Item
-Item
-
-
-A person that is a user of the system but has created an account
-An individual entity in the inventory which has several descriptive
-
-
-An individual entity in the inventory which has several descriptive attribute
-
-
-
-Member
-
-
-A person that is a customer of the system and has requested to be sent
-promotions
-
-
-Manager
-
-
-A single person that has the ability to create, retrieve, update and delete
-items in the store. This person cannot simultaneously act as a Customer
-and Manager.
-
-
-SRS
-
-
-Software Requirements Specification
-
-
-Promotion
-
-
-An item-wide percentage-off price discount applied to a Member's
-shopping cart
-
-
-Session
-
-
-The time which a User is actively using the system
-
-
-Shopping Cart
-
-
-An object that lists a Customer's selected Items, their applied
-promotions and gives them an option to check out
-
-
-User
-
-
-The person who operate the software product
-
-
-Stock
-
-
-The quantity of any particular item the inventory has on hand
-
-
-Transaction
-
-
-The information related to a customer's purchase that is logged
-
-
-
-
-Appendix C: To Be Determined List
-Tracking
-Piracy issue
-Vendor engagement
-Fake product determine.> 
+* Appendix B: To Be Determined List
+1. Tracking
+1. Piracy issue
+1. Vendor engagement
+1. The fake product determined.
