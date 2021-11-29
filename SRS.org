@@ -108,25 +108,42 @@ Since the product uses Hibernate to maintain the database, any problem caused by
 
 * Chapter 3
 
-**  3. External Interface Requirements:
-***  3.1 User Interfaces:
-The GUI part of our product follows the guideline defined over the web and support all the protocol which are necessary to develop the website. The website is a pure HTML based website so it has a normal user interface to provide the user with all the necessary information about the product they are trying to access.
+External Interface Requirements
 
-***  3.2  Hardware Interfaces:
-The hardware constraints are only one that Tomcat server has to be installed, an IDE with spring support should also be available, and the system should have Java 8 JDK 1.8 installed on the computer. Other than this any modern browser will work to display the deployed website.
+3.1
+ 
+User Interfaces
+The GUI part of our product follows the guideline defined over the web and support all the protocol which are necessary to develop the website. The website is a pure HTML base website so it has a normal user interface to provide the user all the necessary information about the product they are trying to access.
+We would create a well constructed User interface where the is able to efficiently,
+1>	Create an ID.
+2>	Generate a password.
+3>	Login.
+4>	Remember password.
+From this interfaces the users are able to enter the user interfaces and perform their works elegantly.
 
-***  3.3  Software Interfaces:
+3.2
+ 
+Hardware Interfaces
+The hardware constraints are only one that Tomcat server has to be installed, an IDE with spring support should also be available, system should have Java 8 JDK 1.8 installed on the computer. Other than this any modern browser will work to display the deployed website. Then we are using java script & also android studios as there we will also try to create a more app like infer-structure. As we will also use Java script which will also create a webpage for the system. So, this type of hardware will mainly be used in our project.
 
-1. The product contains the following dependencies
-1. Java JDK 1.8
-1. Tomcat Server
-1. Spring Version 5+
-1. Spring-Boot version 2+
-1. IDE with spring support
-1. MySQL database
+3.3
+ 
+Software Interfaces
+The product contains following dependencies
+#Java JDK 1.8
+#Java script
+#Tomcat Server
+#Spring Version 5+
+#Spring-Boot version 2+
+#IDE with Spring support
+#MySQL database
+# XAMPP
+#Android studio.
+3.4
+ 
+Communications Interfaces
 
-*** 3.4 Communications Interfaces:
-The product generates an email for some functions so it requires the client's email address and password.
+The product generates an email for some functions so it requires the clients email address and password. We are all thinking of giving it a sharing to the other platforms such as slack, trello, and some other proficient platforms. There would also be a network server for the users to communicate.
 
 * Chapter 4
 
