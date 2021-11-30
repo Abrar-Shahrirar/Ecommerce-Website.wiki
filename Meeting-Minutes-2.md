@@ -1,6 +1,10 @@
 ### Date/Location: 13-Aug-2020, Discord 
 ### Attendees: 
-Abrar Sultan Hud (AS), Kazi Anik Islam (A), Md.Shafayet Alam (MS), Md. Al – Amin (MA) Start Time: 8.00pm End Time: 8.45pm
+``Abrar Shahriar (AS)``, ``Rafsan Bin Firoz (RBF)``, ``Sakibur Rahman Khan (SRK)``, ``Nawar Anbar Fahim (NAF)``, ``Md.Riyad-Ur-Rahman(RR)``
+
+| Start Time  | End Time |
+| ------------- | ------------- |
+| 9.30pm  | 10.30pm  |
 
 ### Actions
 * Complete Use case diagram.
@@ -9,13 +13,16 @@ Abrar Sultan Hud (AS), Kazi Anik Islam (A), Md.Shafayet Alam (MS), Md. Al – Am
 
 | Action | Allocated team member(s) |Deadline |
 | :---         |     :---:      |          ---: |
-| Use case diagram  | git status     | 30/11/2021    |
-| Use case details    | git diff       | 30/11/2021      |
-| Create a Draft UI Design for "Search Similar Medicine" Use Case | git status     | 30/11/2021    |
-| Create a Draft UI Design for "Check Covid-19 Symptoms Online" Use Case   | git diff       | 30/11/2021      |
-| Create a Draft UI Design for "Plasma Service" Use Case  | git status     | 30/11/2021    |
-| Create a Draft UI Design for "Get Emergency Services" Use Case    | git diff       | 30/11/2021      |
-| Create a Draft UI Design for "Reserve Hospital Facilities" Use Case | git status     | 30/11/2021    |
-| Create a Draft UI Design for "Order Covid-19 Test in Home" Use Case   | git diff       | 30/11/2021      |
-| Create a Draft UI Design for "Blog" Use Case  | git status     | 30/11/2021    |
-| Create a Draft UI Design for "Consult Doctor" Use Case   | git diff       | 30/11/2021      |
+| Use case diagram  | (AS), (RBF), (SRK), (NAF), (RR)  | 30/11/2021    |
+| Use case details    | (AS), (RBF), (SRK), (NAF), (RR)       | 30/11/2021      |
+| Create a Draft UI Design for "Login" Use Case | (NAF)     | 30/11/2021    |
+| Create a Draft UI Design for "Registration" Use Case   | (NAF)       | 30/11/2021      |
+| Create a Draft UI Design for "Homepage" Use Case  | (AS)     | 30/11/2021    |
+| Create a Draft UI Design for "Product Uploading" Use Case    | (AS)       | 30/11/2021      |
+| Create a Draft UI Design for "Product pagination" Use Case | (RBF)     | 30/11/2021    |
+| Create a Draft UI Design for "Searching Products" Use Case   | (RBF)       | 30/11/2021      |
+| Create a Draft UI Design for "Cart" Use Case  | (SRK)     | 30/11/2021    |
+| Create a Draft UI Design for "Checkout and Payment" Use Case   | (SRK)       | 30/11/2021      |
+| Create a Draft UI Design for "Comments or review" Use Case  | (RR)     | 30/11/2021    |
+| Create a Draft UI Design for "Product rating" Use Case   | (RR)      | 30/11/2021      |
+
