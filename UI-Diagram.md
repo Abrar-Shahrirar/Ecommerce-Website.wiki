@@ -7,7 +7,7 @@
 ## Homepage:
 ![](https://github.com/Abrar-Shahrirar/CSE-327-Group-7/blob/main/Ui/Home%20page.jpg)
 
-## Product List:
+## Product List and Rating:
 ![](https://github.com/Abrar-Shahrirar/CSE-327-Group-7/blob/main/Ui/product%20list.jpg)
 
 ## Cart:
