@@ -1,4 +1,4 @@
-### Date/Location: 13-Aug-2020, Discord 
+### Date/Location: 30-NOV-2020, Discord 
 ### Attendees: 
 ``Abrar Shahriar (AS)``, ``Rafsan Bin Firoz (RBF)``, ``Sakibur Rahman Khan (SRK)``, ``Nawar Anbar Fahim (NAF)``, ``Md.Riyad-Ur-Rahman(RR)``
 
